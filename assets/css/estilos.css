@@ -1590,3 +1590,154 @@ body:not(.animations-ready) .bio-line {
   }
 
 }
+
+
+/* =========================================
+   W4VZEN — NEWSLETTER THANK YOU PAGE
+========================================= */
+
+.thanks-page {
+  min-height: 85vh;
+  min-height: 85dvh;
+
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 8em 1.5em 5em;
+
+  background: transparent;
+}
+
+.thanks-content {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+.thanks-brand {
+  font-family: 'Anton', Arial, sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  letter-spacing: 0.16em;
+  color: #fff;
+}
+
+.thanks-eyebrow {
+  font-family: 'Staatliches', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.25em;
+  color: rgba(255,255,255,0.55);
+  margin-top: 0.5em;
+}
+
+.thanks-divider {
+  width: 55px;
+  height: 1px;
+  background: rgba(255,255,255,0.5);
+  margin: 2.5em 0;
+}
+
+.thanks-content h1 {
+  font-family: 'Anton', Arial, sans-serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: #fff;
+}
+
+.thanks-content h2 {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-weight: 400;
+  color: rgba(255,255,255,0.9);
+  margin-top: 1.2em;
+}
+
+.thanks-message {
+  max-width: 560px;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.9;
+  color: rgba(255,255,255,0.7);
+  margin-top: 1.8em;
+}
+
+.thanks-signature {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #fff;
+  letter-spacing: 0.02em;
+  margin-top: 1.5em;
+}
+
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 3em;
+  padding: 15px 30px;
+
+  border: 1px solid rgba(255,255,255,0.5);
+  background: transparent;
+
+  color: #fff;
+  text-decoration: none;
+
+  font-family: 'Staatliches', sans-serif;
+  font-size: 1rem;
+  letter-spacing: 0.18em;
+
+  transition: all 0.3s ease;
+}
+
+.back-home:hover {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+  transform: translateY(-3px);
+}
+
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+  .thanks-page {
+    min-height: 85vh;
+    min-height: 85dvh;
+    padding: 7em 1.3em 4em;
+  }
+
+  .thanks-divider {
+    margin: 2em 0;
+  }
+
+  .thanks-message {
+    font-size: 0.9rem;
+    line-height: 1.85;
+  }
+
+  .thanks-signature {
+    font-size: 0.85rem;
+    line-height: 1.7;
+  }
+
+  .back-home {
+    margin-top: 2.5em;
+    padding: 14px 24px;
+    font-size: 0.9rem;
+  }
+
+}
+
