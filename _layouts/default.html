@@ -78,13 +78,17 @@
   <div class="parallax-overlay"></div>
 
   <!-- HEADER -->
+  {% unless page.url contains 'gracias-newsletter' %}
   {% include header.html %}
+{% endunless %}
 
   <!-- CONTENIDO -->
   {{ content }}
 
   <!-- FOOTER -->
+  {% unless page.url contains 'gracias-newsletter' %}
   {% include footer.html %}
+{% endunless %}
 
   <!-- JAVASCRIPT -->
   <script
